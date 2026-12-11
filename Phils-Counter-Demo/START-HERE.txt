@@ -1,5 +1,0 @@
-PHIL’S COUNTER & REWARDS DEMO
-
-Extract this ZIP, then open Phils-Counter-Demo.html in Chrome or Edge.
-Try all four tabs. Under Customers & Rewards, use Try Maya’s next order.
-Orders, rewards, and contact information are fictional. No payments or messages are sent.
